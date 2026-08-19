@@ -40,6 +40,7 @@ layout.json
 Thumbs.db
 ehthumbs.db
 hs_err_pid*.log
+java_pid*.hprof
 replay_pid*.log
 *.launch
-Desktop.ini
+[Dd]esktop.ini

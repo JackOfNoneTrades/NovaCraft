@@ -1,9 +1,11 @@
-package com.nova_craftBlocks.plants;
+package com.NovaCraftBlocks.plants;
 
 import java.util.Random;
 
-import com.nova_craft.sounds.ModSounds;
+import com.NovaCraft.sounds.ModSounds;
+import com.NovaCraftBlocks.NovaCraftBlocks;
 
+import net.minecraft.block.Block;
 import net.minecraft.block.BlockBush;
 import net.minecraft.block.IGrowable;
 import net.minecraft.block.material.Material;
@@ -21,6 +23,11 @@ public class BlockLuminantSapling extends BlockBush implements IGrowable {
 		this.treeGenObject = treeGen;
 		this.setBlockBounds(0.5F - f, 0.0F, 0.5F - f, 0.5F + f, f * 2.0F, 0.5F + f);
 		this.setStepSound(ModSounds.soundMoss);
+	}
+	
+	@Override
+	public boolean canPlaceBlockOn(Block p_149854_1_) {
+		return p_149854_1_ == Blocks.grass || p_149854_1_ == Blocks.dirt || p_149854_1_ == Blocks.farmland || p_149854_1_ == NovaCraftBlocks.rich_etherstone;
 	}
 
 	@Override

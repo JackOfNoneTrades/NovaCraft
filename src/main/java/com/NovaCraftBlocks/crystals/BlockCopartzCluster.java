@@ -1,17 +1,14 @@
-package com.nova_craftBlocks.crystals;
+package com.NovaCraftBlocks.crystals;
 
 import java.util.List;
 import java.util.Random;
-
-import com.nova_craft.Item.Block.ItemCopartzCluster;
-import com.nova_craft.Items.NovaCraftItems;
-import com.nova_craft.core.Utils;
-import com.nova_craft.particles.ParticleHandler;
-import com.nova_craft.renderer.RenderIDs;
-import com.nova_craft.sounds.ModSounds;
-import com.nova_craftBlocks.NovaCraftBlocks;
-import com.nova_craftBlocks.NovaCraftBlocks.ISubBlocksBlock;
-
+import com.NovaCraft.Item.Block.ItemCopartzCluster;
+import com.NovaCraft.Items.NovaCraftItems;
+import com.NovaCraft.core.Utils;
+import com.NovaCraft.renderer.RenderIDs;
+import com.NovaCraft.sounds.ModSounds;
+import com.NovaCraftBlocks.NovaCraftBlocks;
+import com.NovaCraftBlocks.NovaCraftBlocks.ISubBlocksBlock;
 import cpw.mods.fml.relauncher.Side;
 import cpw.mods.fml.relauncher.SideOnly;
 import net.minecraft.block.Block;
@@ -30,11 +27,10 @@ import net.minecraft.util.EnumFacing;
 import net.minecraft.util.IIcon;
 import net.minecraft.world.IBlockAccess;
 import net.minecraft.world.World;
-import net.minecraftforge.common.util.ForgeDirection;
 
 
 public class BlockCopartzCluster extends BlockCopartz implements ISubBlocksBlock {
-
+	
 	private final int type;
 	@SideOnly(Side.CLIENT)
 	private IIcon[] icons;
@@ -50,27 +46,27 @@ public class BlockCopartzCluster extends BlockCopartz implements ISubBlocksBlock
 		this.lightValue = 1;
 		this.type = type;
 	}
-
+	
 	@Override
 	public void onEntityCollidedWithBlock(World world, int x, int y, int z, Entity entity) {
 		if (entity instanceof EntityPlayer) {
 			EntityPlayer player = (EntityPlayer) entity;
 			((EntityLivingBase) entity).addPotionEffect(new PotionEffect(3, 520, 0));
 
-		}
+		}	
 	}
-
+	
     public int getLightValue(IBlockAccess world, int x, int y, int z)
     {
     	int meta = world.getBlockMetadata(x, y, z);
         return getLightValue() + (type * 3) + (meta / 6);
     }
 
-   public Item getItemDropped(int p_149650_1_, Random p_149650_2_, int p_149650_3_)
+   public Item getItemDropped(int p_149650_1_, Random random, int p_149650_3_)
    {
         return NovaCraftItems.copartz_shard;
     }
-
+    
     protected ItemStack createStackedBlock(int p_149644_1_)
     {
         int j = 0;
@@ -83,17 +79,17 @@ public class BlockCopartzCluster extends BlockCopartz implements ISubBlocksBlock
 
         return new ItemStack(item, 1, j);
     }
-
+	
     protected boolean canSilkHarvest()
     {
     	return true;
     }
 
-    public int getDamageValue(World p_149643_1_, int p_149643_2_, int p_149643_3_, int p_149643_4_)
+    public int getDamageValue(World world, int p_149643_2_, int p_149643_3_, int p_149643_4_)
     {
-        return p_149643_1_.getBlockMetadata(p_149643_2_, p_149643_3_, p_149643_4_) < 6 ? 0 : 6;
+        return world.getBlockMetadata(p_149643_2_, p_149643_3_, p_149643_4_) < 6 ? 0 : 6;
     }
-
+    
     public int quantityDropped(int meta, int fortune, Random random)
     {
     	if(this == NovaCraftBlocks.copartz_cluster_2 && meta >= 6) {
@@ -106,14 +102,14 @@ public class BlockCopartzCluster extends BlockCopartz implements ISubBlocksBlock
     	return 0;
     }
 
-    public int quantityDropped(Random p_149745_1_)
+    public int quantityDropped(Random random)
     {
     	if(harvestingWithPickaxe()) {
             return 4;
     	}
     	return 2;
     }
-
+    
     private boolean harvestingWithPickaxe() {
     	return harvesters.get() != null && harvesters.get().getCurrentEquippedItem() != null && harvesters.get().getCurrentEquippedItem().getItem().getToolClasses(harvesters.get().getCurrentEquippedItem()).contains("pickaxe");
     }
@@ -122,7 +118,7 @@ public class BlockCopartzCluster extends BlockCopartz implements ISubBlocksBlock
 	public int onBlockPlaced(World world, int x, int y, int z, int side, float hitX, float hitY, float hitZ, int meta) {
 		return side + meta;
 	}
-
+	
 	@Override
 	public AxisAlignedBB getCollisionBoundingBoxFromPool(World world, int x, int y, int z)
 	{
@@ -183,62 +179,62 @@ public class BlockCopartzCluster extends BlockCopartz implements ISubBlocksBlock
 		}
     }
 
-    protected void checkAndDropBlock(World p_149855_1_, int p_149855_2_, int p_149855_3_, int p_149855_4_)
+    protected void checkAndDropBlock(World world, int p_149855_2_, int p_149855_3_, int p_149855_4_)
     {
-        if (!this.canBlockStay(p_149855_1_, p_149855_2_, p_149855_3_, p_149855_4_))
+        if (!this.canBlockStay(world, p_149855_2_, p_149855_3_, p_149855_4_))
         {
-            this.dropBlockAsItem(p_149855_1_, p_149855_2_, p_149855_3_, p_149855_4_, p_149855_1_.getBlockMetadata(p_149855_2_, p_149855_3_, p_149855_4_), 0);
-            p_149855_1_.setBlockToAir(p_149855_2_, p_149855_3_, p_149855_4_);
+            this.dropBlockAsItem(world, p_149855_2_, p_149855_3_, p_149855_4_, world.getBlockMetadata(p_149855_2_, p_149855_3_, p_149855_4_), 0);
+            world.setBlockToAir(p_149855_2_, p_149855_3_, p_149855_4_);
         }
     }
 
 	@Override
-    public void onNeighborBlockChange(World p_149695_1_, int p_149695_2_, int p_149695_3_, int p_149695_4_, Block p_149695_5_)
+    public void onNeighborBlockChange(World world, int p_149695_2_, int p_149695_3_, int p_149695_4_, Block block)
     {
-        super.onNeighborBlockChange(p_149695_1_, p_149695_2_, p_149695_3_, p_149695_4_, p_149695_5_);
-        this.checkAndDropBlock(p_149695_1_, p_149695_2_, p_149695_3_, p_149695_4_);
+        super.onNeighborBlockChange(world, p_149695_2_, p_149695_3_, p_149695_4_, block);
+        this.checkAndDropBlock(world, p_149695_2_, p_149695_3_, p_149695_4_);
     }
-
+    
 	@Override
 	public boolean canBlockStay(World world, int x, int y, int z) {
 		return this.canPlaceBlockOnSide(world, x, y, z, world.getBlockMetadata(x, y, z));
 	}
-
+	
 	@Override
     public boolean canPlaceBlockOnSide(World world, int x, int y, int z, int side)
     {
 		EnumFacing facing = EnumFacing.getFront(side);
 		return world.getBlock(x - facing.getFrontOffsetX(), y - facing.getFrontOffsetY(), z - facing.getFrontOffsetZ()).isOpaqueCube();
     }
-
+	
 	@Override
 	@SideOnly(Side.CLIENT)
 	public IIcon getIcon(int p_149691_1_, int p_149691_2_)
 	{
 		return this.icons[p_149691_2_ < 6 ? 0 : 1];
 	}
-
+	
 	@Override
 	@SideOnly(Side.CLIENT)
-	public void registerBlockIcons(IIconRegister p_149651_1_)
+	public void registerBlockIcons(IIconRegister iIconRegister)
 	{
 		icons = new IIcon[2];
 		if(type == 0) {
-			icons[0] = p_149651_1_.registerIcon("nova_craft:copartz_bud");
-			icons[1] = p_149651_1_.registerIcon("nova_craft:copartz_medium_bud");
+			icons[0] = iIconRegister.registerIcon("nova_craft:copartz_bud");
+			icons[1] = iIconRegister.registerIcon("nova_craft:copartz_medium_bud");
 		}
 		if(type == 1) {
-			icons[0] = p_149651_1_.registerIcon("nova_craft:copartz_large_bud");
-			icons[1] = p_149651_1_.registerIcon("nova_craft:copartz_cluster");
+			icons[0] = iIconRegister.registerIcon("nova_craft:copartz_large_bud");
+			icons[1] = iIconRegister.registerIcon("nova_craft:copartz_cluster");
 		}
-		super.registerBlockIcons(p_149651_1_);
+		super.registerBlockIcons(iIconRegister);
 	}
-
+	
 	@SideOnly(Side.CLIENT)
-	public void getSubBlocks(Item p_149666_1_, CreativeTabs p_149666_2_, List p_149666_3_)
+	public void getSubBlocks(Item item, CreativeTabs tabs, List list)
 	{
-		p_149666_3_.add(new ItemStack(p_149666_1_, 1, 0));
-		p_149666_3_.add(new ItemStack(p_149666_1_, 1, 6));
+		list.add(new ItemStack(item, 1, 0));
+		list.add(new ItemStack(item, 1, 6));
 	}
 
 	@Override
@@ -260,7 +256,7 @@ public class BlockCopartzCluster extends BlockCopartz implements ISubBlocksBlock
 	public Class<? extends ItemBlock> getItemBlockClass() {
 		return ItemCopartzCluster.class;
 	}
-
-
+        
+    
 }
 

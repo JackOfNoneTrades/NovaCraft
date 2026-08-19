@@ -1,4 +1,4 @@
-package com.nova_craftBlocks.decorative;
+package com.NovaCraftBlocks.decorative;
 
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockStairs;

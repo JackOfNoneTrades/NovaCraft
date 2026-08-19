@@ -1,16 +1,13 @@
-package com.nova_craftBlocks.plants.end;
+package com.NovaCraftBlocks.plants.end;
 
 import java.util.ArrayList;
 import java.util.Random;
-
-import com.nova_craft.sounds.ModSounds;
-import com.nova_craftBlocks.NovaCraftBlocks;
-
+import com.NovaCraft.sounds.ModSounds;
+import com.NovaCraftBlocks.NovaCraftBlocks;
 import cpw.mods.fml.relauncher.Side;
 import cpw.mods.fml.relauncher.SideOnly;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockBush;
-import net.minecraft.init.Blocks;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.util.AxisAlignedBB;
@@ -41,15 +38,15 @@ public class BlockDestitudeBloom extends BlockBush implements IShearable {
 		return (soil != null && this.canPlaceBlockAt(world, x, y, z));
 	}
 
-	public int getRenderType() {
+	public int getRenderType() {    
 		return 1;
 	  }
-
+	
 	@Override
 	public Item getItemDropped(int meta, Random random, int fortune) {
 		return null;
 	}
-
+	
 	public boolean isShearable(ItemStack item, IBlockAccess world, int x, int y, int z)
 	{
 		return true;
@@ -61,7 +58,7 @@ public class BlockDestitudeBloom extends BlockBush implements IShearable {
 	            ret.add(new ItemStack(NovaCraftBlocks.destitude_bloom));
 	        return ret;
 	}
-
+	
 	@SideOnly(Side.CLIENT)
     public void randomDisplayTick(World p_149734_1_, int p_149734_2_, int p_149734_3_, int p_149734_4_, Random p_149734_5_)
     {
@@ -73,5 +70,5 @@ public class BlockDestitudeBloom extends BlockBush implements IShearable {
             p_149734_1_.spawnParticle("townaura", (double)((float)p_149734_2_ + p_149734_5_.nextFloat()), (double)((float)p_149734_3_ + 1.3F), (double)((float)p_149734_4_ + p_149734_5_.nextFloat()), 0.0D, 0.0D, 0.0D);
         }
     }
-
+	
 }

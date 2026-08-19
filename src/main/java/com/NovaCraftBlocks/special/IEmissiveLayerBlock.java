@@ -1,4 +1,4 @@
-package com.nova_craftBlocks.special;
+package com.NovaCraftBlocks.special;
 
 import net.minecraft.world.IBlockAccess;
 

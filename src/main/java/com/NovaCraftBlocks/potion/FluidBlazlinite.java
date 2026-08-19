@@ -1,4 +1,4 @@
-package com.nova_craftBlocks.potion;
+package com.NovaCraftBlocks.potion;
 
 import net.minecraftforge.fluids.*;
 

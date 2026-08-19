@@ -1,42 +1,28 @@
-package com.nova_craftBlocks.container;
+package com.NovaCraftBlocks.container;
 
-import java.util.Iterator;
 import java.util.Random;
-
-import com.nova_craft.NovaCraft;
-import com.nova_craft.Items.NovaCraftItems;
-import com.nova_craft.achievements.AchievementsNovaCraft;
-import com.nova_craft.config.Configs;
-import com.nova_craft.entity.EntitySculkSymbiote;
-import com.nova_craft.particles.ParticleHandler;
-import com.nova_craft.registry.OtherModItems;
-import com.nova_craft.sounds.ModSounds;
-import com.nova_craftBlocks.NovaCraftBlocks;
-import com.ibm.icu.impl.duration.impl.Utils;
-
+import com.NovaCraft.Items.NovaCraftItems;
+import com.NovaCraft.config.Configs;
+import com.NovaCraft.particles.ParticleHandler;
+import com.NovaCraft.registry.OtherModItems;
 import cpw.mods.fml.common.Loader;
 import cpw.mods.fml.relauncher.Side;
 import cpw.mods.fml.relauncher.SideOnly;
 import net.minecraft.block.Block;
-import net.minecraft.block.BlockRotatedPillar;
 import net.minecraft.block.material.Material;
 import net.minecraft.client.renderer.texture.IIconRegister;
-import net.minecraft.entity.Entity;
-import net.minecraft.entity.EntityLivingBase;
 import net.minecraft.entity.item.EntityItem;
-import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.init.Items;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.util.IIcon;
-import net.minecraft.world.IBlockAccess;
 import net.minecraft.world.World;
 
 public class BlockNetherChest extends Block {
 
 	@SideOnly(Side.CLIENT)
 	private IIcon iconFace, iconTop;
-
+	
 	public BlockNetherChest() {
 		super(Material.rock);
 		this.setHardness(50);
@@ -44,7 +30,7 @@ public class BlockNetherChest extends Block {
 		this.setStepSound(Block.soundTypeWood);
 		this.setHarvestLevel("axe", 0);
 	}
-
+	
 	@Override
 	@SideOnly(Side.CLIENT)
 	public IIcon getIcon(int side, int meta){
@@ -58,21 +44,21 @@ public class BlockNetherChest extends Block {
 		iconFace = iconRegister.registerIcon("nova_craft:nether_crate");
 		iconTop = iconRegister.registerIcon("nova_craft:nether_crate");
 	}
-
+	
 	public Item getItemDropped(final int metadata, final Random rand, final int fortune) {
         return null;
     }
-
+	
 	protected boolean canSilkHarvest() {
         return false;
     }
-
+	
 	public void onBlockDestroyedByPlayer(World world, int x, int y, int z, int l) {
 		int rand2 = (int)(1 + Math.random() * 16);
 		int rand = (int)(1 + Math.random() * 11);
-
+		
 		switch (rand2) {
-
+		
 		case 1: if (!world.isRemote) {
 			EntityItem entityItem = new EntityItem(world, x, y, z, new ItemStack(Items.iron_ingot, 6 + rand));
 
@@ -90,104 +76,104 @@ public class BlockNetherChest extends Block {
 		}
 		case 3: if (!world.isRemote) {
 			EntityItem entityItem = new EntityItem(world, x, y, z, new ItemStack(Items.gold_ingot, 8 + rand));
-
+			
 			world.spawnEntityInWorld(entityItem);
 		}
 		case 4: if (!world.isRemote) {
 			EntityItem entityItem = new EntityItem(world, x, y, z, new ItemStack(NovaCraftItems.vanite_chunk, 8 + rand));
-
+			
 			world.spawnEntityInWorld(entityItem);
 		}
 		case 5: if (!world.isRemote) {
 			EntityItem entityItem = new EntityItem(world, x, y, z, new ItemStack(NovaCraftItems.vanite_chunk, 12 + rand));
-
+			
 			world.spawnEntityInWorld(entityItem);
 		}
 		case 6: if (!world.isRemote) {
 			EntityItem entityItem = new EntityItem(world, x, y, z, new ItemStack(Items.gold_ingot, 5 + rand));
-
+			
 			world.spawnEntityInWorld(entityItem);
 		}
 		case 7: if (!world.isRemote) {
 			EntityItem entityItem = new EntityItem(world, x, y, z, new ItemStack(NovaCraftItems.flaming_pitcher_petal, 1));
-
+			
 			world.spawnEntityInWorld(entityItem);
-		}
+		}		
 		case 8: if (!world.isRemote) {
 			EntityItem entityItem = new EntityItem(world, x, y, z, new ItemStack(NovaCraftItems.brimstone_dust, 15 + rand));
-
+			
 			world.spawnEntityInWorld(entityItem);
 		}
 		case 9: if (!world.isRemote) {
 			EntityItem entityItem = new EntityItem(world, x, y, z, new ItemStack(NovaCraftItems.blazing_coal, 4 + rand));
-
+			
 			world.spawnEntityInWorld(entityItem);
 		}
 		case 10: if (!world.isRemote) {
 			EntityItem entityItem = new EntityItem(world, x, y, z, new ItemStack(Items.quartz, 22 + rand));
-
+			
 			world.spawnEntityInWorld(entityItem);
 		}
-
+		
 		case 11: if (!world.isRemote) {
 			EntityItem entityItem = new EntityItem(world, x, y, z, new ItemStack(Items.quartz, 12 + rand));
-
+			
 			world.spawnEntityInWorld(entityItem);
 		}
-
+		
 		case 12: if (!world.isRemote) {
 			EntityItem entityItem = new EntityItem(world, x, y, z, new ItemStack(Items.iron_ingot, 6 + rand));
-
+			
 			world.spawnEntityInWorld(entityItem);
 		}
-
+		
 		case 13: if (!world.isRemote) {
 			if (Loader.isModLoaded("divinerpg")) {
 			EntityItem entityItem = new EntityItem(world, x, y, z, new ItemStack(OtherModItems.netheriteIngot, 2 + rand));
-
+			
 			world.spawnEntityInWorld(entityItem);
 			}
-		}
+		}	
 
 		case 14: if (!world.isRemote) {
 			if (Loader.isModLoaded("netherlicious")) {
 			EntityItem entityItem = new EntityItem(world, x, y, z, new ItemStack(OtherModItems.VoidQuartzItem, 10 + rand));
-
+			
 			world.spawnEntityInWorld(entityItem);
 			}
 		}
-
+		
 		case 15: if (!world.isRemote) {
 			if (Loader.isModLoaded("netherlicious")) {
 			EntityItem entityItem = new EntityItem(world, x, y, z, new ItemStack(OtherModItems.Nugget, 15 + rand));
-
+			
 			world.spawnEntityInWorld(entityItem);
 			}
 		}
-
+		
 		case 16: if (!world.isRemote) {
 			if (Loader.isModLoaded("netherlicious")) {
 			EntityItem entityItem = new EntityItem(world, x, y, z, new ItemStack(OtherModItems.Materials, 1));
-
+			
 			world.spawnEntityInWorld(entityItem);
 			}
 		}
-
+		
 		}
 	}
-
+	
 	@Override
     @SideOnly(Side.CLIENT)
-    public void randomDisplayTick(final World p_149734_1_, final int p_149734_2_, final int p_149734_3_, final int p_149734_4_, final Random p_149734_5_) {
-        super.randomDisplayTick(p_149734_1_, p_149734_2_, p_149734_3_, p_149734_4_, p_149734_5_);
-        if (p_149734_5_.nextInt(35) == 0) {
-            ParticleHandler.TREASURE.spawn(p_149734_1_, p_149734_2_ + p_149734_5_.nextFloat(), p_149734_3_ + 0.1f, p_149734_4_ + p_149734_5_.nextFloat(), 0.0, 0.0, 0.0, 0.0f, new Object[0]);
-            ParticleHandler.TREASURE.spawn(p_149734_1_, p_149734_2_ + p_149734_5_.nextFloat(), p_149734_3_ + 0.4f, p_149734_4_ + p_149734_5_.nextFloat(), 0.0, 0.0, 0.0, 0.0f, new Object[0]);
-            ParticleHandler.TREASURE.spawn(p_149734_1_, p_149734_2_ + p_149734_5_.nextFloat(), p_149734_3_ + 0.6f, p_149734_4_ + p_149734_5_.nextFloat(), 0.0, 0.0, 0.0, 0.0f, new Object[0]);
-            ParticleHandler.TREASURE.spawn(p_149734_1_, p_149734_2_ + p_149734_5_.nextFloat(), p_149734_3_ + 0.9f, p_149734_4_ + p_149734_5_.nextFloat(), 0.0, 0.0, 0.0, 0.0f, new Object[0]);
-            ParticleHandler.TREASURE.spawn(p_149734_1_, p_149734_2_ + p_149734_5_.nextFloat(), p_149734_3_ + 1.1f, p_149734_4_ + p_149734_5_.nextFloat(), 0.0, 0.0, 0.0, 0.0f, new Object[0]);
-        }
-
+    public void randomDisplayTick(final World world, final int p_149734_2_, final int p_149734_3_, final int p_149734_4_, final Random random) {
+        super.randomDisplayTick(world, p_149734_2_, p_149734_3_, p_149734_4_, random);
+        if (random.nextInt(35) == 0) {
+            ParticleHandler.TREASURE.spawn(world, p_149734_2_ + random.nextFloat(), p_149734_3_ + 0.1f, p_149734_4_ + random.nextFloat(), 0.0, 0.0, 0.0, 0.0f, new Object[0]);
+            ParticleHandler.TREASURE.spawn(world, p_149734_2_ + random.nextFloat(), p_149734_3_ + 0.4f, p_149734_4_ + random.nextFloat(), 0.0, 0.0, 0.0, 0.0f, new Object[0]);
+            ParticleHandler.TREASURE.spawn(world, p_149734_2_ + random.nextFloat(), p_149734_3_ + 0.6f, p_149734_4_ + random.nextFloat(), 0.0, 0.0, 0.0, 0.0f, new Object[0]);
+            ParticleHandler.TREASURE.spawn(world, p_149734_2_ + random.nextFloat(), p_149734_3_ + 0.9f, p_149734_4_ + random.nextFloat(), 0.0, 0.0, 0.0, 0.0f, new Object[0]);
+            ParticleHandler.TREASURE.spawn(world, p_149734_2_ + random.nextFloat(), p_149734_3_ + 1.1f, p_149734_4_ + random.nextFloat(), 0.0, 0.0, 0.0, 0.0f, new Object[0]);
+        }	
+        
     }
 
 }

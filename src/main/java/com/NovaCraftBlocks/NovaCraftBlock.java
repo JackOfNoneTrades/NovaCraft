@@ -1,4 +1,4 @@
-package com.nova_craftBlocks;
+package com.NovaCraftBlocks;
 
 import net.minecraft.block.Block;
 import net.minecraft.block.material.Material;

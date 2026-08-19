@@ -28,6 +28,91 @@
       "entity/glow_squid/death3"
     ]
   },
+
+  "ravager.living": {
+    "category": "hostile",
+    "sounds": [
+      "entity/ravager/idle1",
+      "entity/ravager/idle2",
+      "entity/ravager/idle3",
+      "entity/ravager/idle4",
+      "entity/ravager/idle5"
+    ]
+  },
+
+  "ravager.hurt": {
+    "category": "hostile",
+    "sounds": [
+      "entity/ravager/hurt1",
+      "entity/ravager/hurt2",
+      "entity/ravager/hurt3",
+      "entity/ravager/hurt4"
+    ]
+  },
+
+  "ravager.death": {
+    "category": "hostile",
+    "sounds": [
+      "entity/ravager/death1",
+      "entity/ravager/death2",
+      "entity/ravager/death3"
+    ]
+  },
+
+  "ravager.step": {
+    "category": "hostile",
+    "sounds": [
+      "entity/ravager/step1",
+      "entity/ravager/step2",
+      "entity/ravager/step3",
+      "entity/ravager/step4",
+      "entity/ravager/step5"
+    ]
+  },
+  
+  "frog.living": {
+  "category": "neutral",
+  "sounds": [
+      "entity/frog/idle1",
+      "entity/frog/idle2",
+      "entity/frog/idle3",
+      "entity/frog/idle4",
+      "entity/frog/idle5",
+      "entity/frog/idle6",
+      "entity/frog/idle7",
+      "entity/frog/idle8"
+    ]
+  },
+  
+  "frog.hurt": {
+  "category": "neutral",
+  "sounds": [
+      "entity/frog/hurt1",
+      "entity/frog/hurt2",
+      "entity/frog/hurt3",
+      "entity/frog/hurt4",
+      "entity/frog/hurt5"
+    ]
+  },
+  
+  "frog.death": {
+  "category": "neutral",
+  "sounds": [
+      "entity/frog/death1",
+      "entity/frog/death2",
+      "entity/frog/death3"
+    ]
+  },
+  
+  "frog.step": {
+  "category": "neutral",
+  "sounds": [
+      "entity/frog/step1",
+      "entity/frog/step2",
+      "entity/frog/step3",
+      "entity/frog/step4"
+    ]
+  },
   
   "outsider.living": {
   "category": "hostile",
@@ -61,6 +146,46 @@
   "category": "hostile",
   "sounds": [
       "entity/deepoid/death"
+    ]
+  },
+  
+  "creaking.hurt": {
+  "category": "hostile",
+  "sounds": [
+      "entity/creaking/hurt1",
+      "entity/creaking/hurt2",
+      "entity/creaking/hurt3",
+      "entity/creaking/hurt4"
+    ]
+  },
+  
+  "creaking.living": {
+  "category": "hostile",
+  "sounds": [
+      "entity/creaking/idle1",
+      "entity/creaking/idle2",
+      "entity/creaking/idle3",
+      "entity/creaking/idle4",
+      "entity/creaking/idle5",
+      "entity/creaking/idle6"
+    ]
+  },
+  
+  "creaking.death": {
+  "category": "hostile",
+  "sounds": [
+      "entity/creaking/death"
+    ]
+  },
+  
+  "creaking.step": {
+  "category": "hostile",
+  "sounds": [
+      "entity/creaking/step1",
+      "entity/creaking/step2",
+      "entity/creaking/step3",
+      "entity/creaking/step4",
+      "entity/creaking/step5"
     ]
   },
   
@@ -271,6 +396,15 @@
       "entity/goat/step6"
     ]
   },
+
+  "vanite_anvil.use": {
+    "category": "neutral",
+    "sounds": [
+      "misc/vanite_anvil/use1",
+      "misc/vanite_anvil/use2",
+      "misc/vanite_anvil/use3"
+    ]
+  },
   
   "trident.impact": {
   "category": "neutral",
@@ -366,6 +500,136 @@
       {
         "name": "music/5",
         "stream": true
+      }
+    ]
+  },
+
+  "ambient.cave_new1": {
+    "category": "ambient",
+    "sounds": [
+      {
+        "name": "cave/caveNew1",
+        "stream": false
+      }
+    ]
+  },
+
+  "ambient.cave_new2": {
+    "category": "ambient",
+    "sounds": [
+      {
+        "name": "cave/caveNew2",
+        "stream": false
+      }
+    ]
+  },
+
+  "ambient.cave_new3": {
+    "category": "ambient",
+    "sounds": [
+      {
+        "name": "cave/caveNew3",
+        "stream": false
+      }
+    ]
+  },
+
+  "ambient.cave_new4": {
+    "category": "ambient",
+    "sounds": [
+      {
+        "name": "cave/caveNew4",
+        "stream": false
+      }
+    ]
+  },
+
+  "ambient.cave_new5": {
+    "category": "ambient",
+    "sounds": [
+      {
+        "name": "cave/caveNew5",
+        "stream": false
+      }
+    ]
+  },
+
+  "ambient.cave_new6": {
+    "category": "ambient",
+    "sounds": [
+      {
+        "name": "cave/caveNew6",
+        "stream": false
+      }
+    ]
+  },
+
+  "ambient.cave_new7": {
+    "category": "ambient",
+    "sounds": [
+      {
+        "name": "cave/caveNew7",
+        "stream": false
+      }
+    ]
+  },
+
+  "ambient.cave_new8": {
+    "category": "ambient",
+    "sounds": [
+      {
+        "name": "cave/caveNew8",
+        "stream": false
+      }
+    ]
+  },
+
+  "ambient.cave_new9": {
+    "category": "ambient",
+    "sounds": [
+      {
+        "name": "cave/caveNew9",
+        "stream": false
+      }
+    ]
+  },
+
+  "ambient.cave_new10": {
+    "category": "ambient",
+    "sounds": [
+      {
+        "name": "cave/caveNew10",
+        "stream": false
+      }
+    ]
+  },
+
+  "ambient.cave_new11": {
+    "category": "ambient",
+    "sounds": [
+      {
+        "name": "cave/caveNew11",
+        "stream": false
+      }
+    ]
+  },
+
+  "ambient.cave_new12": {
+    "category": "ambient",
+    "sounds": [
+      {
+        "name": "cave/caveNew12",
+        "stream": false
+      }
+    ]
+  },
+
+  "ambient.cave_new13": {
+    "category": "ambient",
+    "sounds": [
+      {
+        "name": "cave/caveNew13",
+        "stream": false
       }
     ]
   },

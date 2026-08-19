@@ -1,4 +1,4 @@
-package com.nova_craftBlocks.special;
+package com.NovaCraftBlocks.special;
 
 import cpw.mods.fml.relauncher.Side;
 import cpw.mods.fml.relauncher.SideOnly;

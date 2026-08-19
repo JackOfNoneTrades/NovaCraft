@@ -1,10 +1,8 @@
-package com.nova_craftBlocks.decorative;
+package com.NovaCraftBlocks.decorative;
 
 import java.util.Random;
-
-import com.nova_craft.sounds.ModSounds;
-import com.nova_craftBlocks.NovaCraftBlocks;
-
+import com.NovaCraft.sounds.ModSounds;
+import com.NovaCraftBlocks.NovaCraftBlocks;
 import cpw.mods.fml.relauncher.Side;
 import cpw.mods.fml.relauncher.SideOnly;
 import net.minecraft.block.Block;
@@ -26,13 +24,13 @@ public class BlocksNovaCraftSlab extends BlockSlab {
 	}
 
 	@Override
-	public Item getItem(World p_149694_1_, int p_149694_2_, int p_149694_3_, int p_149694_4_) {
+	public Item getItem(World world, int p_149694_2_, int p_149694_3_, int p_149694_4_) {
 		return Item.getItemFromBlock(this.getDroppedSlab());
 	}
 
 	public Block getDroppedSlab() {
 		if (this == NovaCraftBlocks.grimstone_double_slab) {
-			return NovaCraftBlocks.grimstone_slab;
+			return NovaCraftBlocks.grimstone_slab;		 
 		} else if (this == NovaCraftBlocks.cobbled_grimstone_double_slab) {
 			return NovaCraftBlocks.cobbled_grimstone_slab;
 		} else if (this == NovaCraftBlocks.cobbled_nullstone_double_slab) {
@@ -77,6 +75,16 @@ public class BlocksNovaCraftSlab extends BlockSlab {
 			return NovaCraftBlocks.vanite_brick_slab;
 		} else if (this == NovaCraftBlocks.carved_vanite_brick_double_slab) {
 			return NovaCraftBlocks.carved_vanite_brick_slab;
+		} else if (this == NovaCraftBlocks.basal_brick_double_slab) {
+			return NovaCraftBlocks.basal_brick_slab;
+		} else if (this == NovaCraftBlocks.basal_double_slab) {
+			return NovaCraftBlocks.basal_slab;
+		} else if (this == NovaCraftBlocks.cinnabar_double_slab) {
+			return NovaCraftBlocks.cinnabar_slab;
+		} else if (this == NovaCraftBlocks.stibnite_brick_double_slab) {
+			return NovaCraftBlocks.stibnite_brick_slab;
+		} else if (this == NovaCraftBlocks.cinnabar_brick_double_slab) {
+			return NovaCraftBlocks.cinnabar_brick_slab;
 		}
 		else {
 			return this;
@@ -97,7 +105,7 @@ public class BlocksNovaCraftSlab extends BlockSlab {
 	public String func_150002_b(int meta) {
 		return this.name;
 	}
-
+	
 	@Override
 	@SideOnly(Side.CLIENT)
 	public int getRenderBlockPass() {

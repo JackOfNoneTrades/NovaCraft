@@ -1,11 +1,11 @@
-package com.nova_craftBlocks.sculk;
+package com.NovaCraftBlocks.sculk;
 
 import java.util.Random;
 
-import com.nova_craft.config.Configs;
-import com.nova_craft.registry.OtherModBlocks;
-import com.nova_craft.sounds.ModSounds;
-import com.nova_craftBlocks.NovaCraftBlocks;
+import com.NovaCraft.config.Configs;
+import com.NovaCraft.registry.OtherModBlocks;
+import com.NovaCraft.sounds.ModSounds;
+import com.NovaCraftBlocks.NovaCraftBlocks;
 
 import net.minecraft.block.Block;
 import net.minecraft.block.IGrowable;
@@ -27,11 +27,11 @@ import cpw.mods.fml.relauncher.SideOnly;
 public class BlockSculkGrimstone extends Block implements IGrowable {
 
 	@SideOnly(Side.CLIENT)
-	private IIcon blockIconTop;
+	private IIcon[] topIcons;
+	private IIcon sideIcon;
 
 	public BlockSculkGrimstone() {
 		super(Material.grass);
-
 		this.setHardness(2.45F);
 		this.setResistance(2.45F);
 		this.setTickRandomly(true);
@@ -53,19 +53,19 @@ public class BlockSculkGrimstone extends Block implements IGrowable {
 					if (worldIn.getBlock(i1, j1, k1) == Blocks.stone && worldIn.getBlockLightValue(i1, j1 + 1, k1) <= 3 && worldIn.getBlockLightOpacity(i1, j1 + 1, k1) <= 2) {
 						worldIn.setBlock(i1, j1, k1, NovaCraftBlocks.sculk_stone);
 					}
-
+					
 					else if (worldIn.getBlock(i1, j1, k1) == NovaCraftBlocks.grimstone && worldIn.getBlockLightValue(i1, j1 + 1, k1) <= 3 && worldIn.getBlockLightOpacity(i1, j1 + 1, k1) <= 2) {
 						worldIn.setBlock(i1, j1, k1, NovaCraftBlocks.sculk_grimstone);
 					}
-
+					
 					else if (worldIn.getBlock(i1, j1, k1) == NovaCraftBlocks.nullstone && worldIn.getBlockLightValue(i1, j1 + 1, k1) <= 3 && worldIn.getBlockLightOpacity(i1, j1 + 1, k1) <= 2) {
 						worldIn.setBlock(i1, j1, k1, NovaCraftBlocks.sculk_nullstone);
 					}
-
+					
 					else if (worldIn.getBlock(i1, j1, k1) == Blocks.end_stone && worldIn.getBlockLightValue(i1, j1 + 1, k1) <= 3 && worldIn.getBlockLightOpacity(i1, j1 + 1, k1) <= 2) {
 						worldIn.setBlock(i1, j1, k1, NovaCraftBlocks.sculk_endstone);
 					}
-
+					
 					else if (worldIn.getBlock(i1, j1, k1) == OtherModBlocks.deepslate && worldIn.getBlockLightValue(i1, j1 + 1, k1) <= 3 && worldIn.getBlockLightOpacity(i1, j1 + 1, k1) <= 2) {
 						worldIn.setBlock(i1, j1, k1, NovaCraftBlocks.sculk_deepslate);
 					}
@@ -87,14 +87,34 @@ public class BlockSculkGrimstone extends Block implements IGrowable {
 	@Override
 	@SideOnly(Side.CLIENT)
 	public void registerBlockIcons(IIconRegister registry) {
-		this.blockIcon = registry.registerIcon("nova_craft:sculk_grimstone");
-		this.blockIconTop = registry.registerIcon("nova_craft:sculk_sensor_top");
+		this.topIcons = new IIcon[4];
+		for (int i = 0; i < 4; i++) {
+			this.topIcons[i] = registry.registerIcon("nova_craft:sculk_sensor_top_" + i);
+		}
+		this.sideIcon = registry.registerIcon("nova_craft:sculk_grimstone");
+	}
+
+	@Override
+	@SideOnly(Side.CLIENT)
+	public IIcon getIcon(IBlockAccess world, int x, int y, int z, int side) {
+		if (side == 1) {
+			int hash = x * 3129871 ^ z * 116129781 ^ y;
+			hash = hash * hash * 42317861 + hash * 11;
+			int rotation = (hash >> 16) & 3;
+			return this.topIcons[rotation];
+		} else if (side == 0) {
+			return NovaCraftBlocks.grimstone.getBlockTextureFromSide(side);
+		} else {
+			return this.sideIcon;
+		}
 	}
 
 	@Override
 	@SideOnly(Side.CLIENT)
 	public IIcon getIcon(int side, int meta) {
-		return side == 1 ? this.blockIconTop : (side == 0 ? NovaCraftBlocks.grimstone.getBlockTextureFromSide(side) : this.blockIcon);
+		if (side == 1) return topIcons[0];
+		if (side == 0) return NovaCraftBlocks.grimstone.getBlockTextureFromSide(side);
+		return sideIcon;
 	}
 
 
@@ -125,7 +145,7 @@ public class BlockSculkGrimstone extends Block implements IGrowable {
 					k1 += p_149853_2_.nextInt(3) - 1;
 
 					if ((p_149853_1_.getBlock(i1, j1 - 1, k1) == NovaCraftBlocks.sculk_stone || p_149853_1_.getBlock(i1, j1 - 1, k1) == NovaCraftBlocks.sculk_grimstone
-					   || p_149853_1_.getBlock(i1, j1 - 1, k1) == NovaCraftBlocks.sculk_nullstone || p_149853_1_.getBlock(i1, j1 - 1, k1) == NovaCraftBlocks.sculk_deepslate
+					   || p_149853_1_.getBlock(i1, j1 - 1, k1) == NovaCraftBlocks.sculk_nullstone || p_149853_1_.getBlock(i1, j1 - 1, k1) == NovaCraftBlocks.sculk_deepslate 
 					   || p_149853_1_.getBlock(i1, j1 - 1, k1) == NovaCraftBlocks.sculk_endstone) && !p_149853_1_.getBlock(i1, j1, k1).isNormalCube()) {
 						++l1;
 						continue;
@@ -164,7 +184,7 @@ public class BlockSculkGrimstone extends Block implements IGrowable {
 			}
 		}
 	}
-
+	
 	@Override
 	public int tickRate(World world) {
 		return 30000;

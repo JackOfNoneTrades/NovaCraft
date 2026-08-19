@@ -1,19 +1,13 @@
-package com.nova_craftBlocks.ores;
+package com.NovaCraftBlocks.ores;
 
 import java.util.Random;
-
-import com.nova_craft.NovaCraft;
-import com.nova_craft.Items.NovaCraftItems;
-import com.nova_craft.sounds.ModSounds;
-import com.ibm.icu.impl.duration.impl.Utils;
-
+import com.NovaCraft.Items.NovaCraftItems;
+import com.NovaCraft.sounds.ModSounds;
 import cpw.mods.fml.relauncher.Side;
 import cpw.mods.fml.relauncher.SideOnly;
 import net.minecraft.block.Block;
-import net.minecraft.block.BlockRotatedPillar;
 import net.minecraft.block.material.Material;
 import net.minecraft.client.renderer.texture.IIconRegister;
-import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.item.Item;
 import net.minecraft.util.IIcon;
 import net.minecraft.util.MathHelper;
@@ -24,7 +18,7 @@ public class BlockNullstoneVaniteOre extends Block {
 
 	@SideOnly(Side.CLIENT)
 	private IIcon iconFace, iconTop;
-
+	
 	public BlockNullstoneVaniteOre() {
 		super(Material.rock);
 		this.setHardness(6);
@@ -32,7 +26,7 @@ public class BlockNullstoneVaniteOre extends Block {
 		this.setStepSound(ModSounds.soundNullstone);
 		this.setHarvestLevel("pickaxe", 3);
 	}
-
+	
 	@Override
 	@SideOnly(Side.CLIENT)
 	public IIcon getIcon(int side, int meta){
@@ -46,15 +40,15 @@ public class BlockNullstoneVaniteOre extends Block {
 		iconFace = iconRegister.registerIcon("nova_craft:nullstone_vanite_ore");
 		iconTop = iconRegister.registerIcon("nova_craft:nullstone_vanite_ore");
 	}
-
+	
 	public int quantityDropped(final Random random) {
 		return 1 + random.nextInt(2);
     }
-
+	
 	public Item getItemDropped(final int metadata, final Random rand, final int fortune) {
         return NovaCraftItems.vanite_chunk;
     }
-
+	
 	@Override
 	public int quantityDroppedWithBonus(int fortune, Random random) {
 		if (fortune > 0 && Item.getItemFromBlock(this) != this.getItemDropped(0, random, fortune)) {
@@ -69,23 +63,23 @@ public class BlockNullstoneVaniteOre extends Block {
 			return this.quantityDropped(random);
 		}
 	}
-
+	
 	@Override
 	public int getExpDrop(IBlockAccess p_149690_1_, int p_149690_5_, int p_149690_7_) {
 		Random random = new Random();
 
 		if (this.getItemDropped(p_149690_5_, random, p_149690_7_) != Item.getItemFromBlock(this)) {
-			int amount = 0;
-
+			int amount = 0;	
+			
 				amount = MathHelper.getRandomIntegerInRange(random, 3, 5);
-
+			
 
 			return amount;
 		}
 
 		return 0;
 	}
-
+	
 	public void randomDisplayTick(World world, int i, int j, int k, Random random) {
 		World par1World = world;
 		int par2 = i;

@@ -1,19 +1,13 @@
-package com.nova_craftBlocks.crystals;
+package com.NovaCraftBlocks.crystals;
 
 import java.util.Random;
-
-import com.nova_craft.sounds.ModSounds;
-import com.nova_craft.sounds.Reference;
-
+import com.NovaCraft.sounds.ModSounds;
 import net.minecraft.block.Block;
 import net.minecraft.block.material.Material;
-import net.minecraft.entity.Entity;
-import net.minecraft.entity.IProjectile;
 import net.minecraft.item.Item;
-import net.minecraft.world.World;
 
 public class BlockNull extends Block {
-
+	
 	public BlockNull() {
 		this(Material.glass);
 	}
@@ -23,12 +17,12 @@ public class BlockNull extends Block {
 		setResistance(4.5F);
 		this.setStepSound(ModSounds.soundCrystal);
 	}
-
+	
 	protected boolean canSilkHarvest() {
         return false;
     }
-
-	public Item getItemDropped(int p_149650_1_, Random p_149650_2_, int p_149650_3_)
+	
+	public Item getItemDropped(int p_149650_1_, Random random, int p_149650_3_)
     {
         return null;
     }

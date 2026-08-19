@@ -43,6 +43,7 @@ item.infused_larimar_shard.name=Infused Larimar Shard
 item.infused_tsavorokite_shard.name=Infused Tsavorokite Shard
 item.infused_yttrlinsite_shard.name=Infused Yttrlinsite Shard
 item.infused_aether_shard.name=Infused Aether Shard
+item.cave_berry.name=Cave Berry
 item.anomalous_essence.name=Anomalous Essence
 item.corrupted_essence.name=Corrupted Essence
 item.reinforced_vanite_ingot.name=Reinforced Vanite Ingot
@@ -52,7 +53,7 @@ item.raw_blazing_charger.name=Raw Blazing Charger
 item.cooked_blazing_charger.name=Cooked Blazing Charger
 item.null_cube_slime.name=Null Cube Slimeball
 item.enflamed_null_cube_slimeball.name=Nullified Slimeball
-item.enhanced_enflamed_null_cube_slimeball.name=Superheated Nullified Slimeball
+item.enhanced_enflamed_null_cube_slimeball.name=Crystallized Slimeball
 item.warden_shard.name=Warden Shard
 item.flaming_pitcher_petal.name=Flaming Pitcher Petal
 item.blazing_coal.name=Blazing Coal
@@ -119,6 +120,38 @@ item.prisoner_eye.name=Prisoner Eye
 item.unknown_star.name=Unknown Star
 item.impure_outsider_ingot.name=Impure Outsider Ingot
 item.outsider_ingot.name=Outsider Ingot
+item.blazinite_powder.name=Blazinite Powder
+item.raw_frog_leg.name=Raw Frog Leg
+item.cooked_frog_leg.name=Cooked Frog Leg
+item.raw_iridium.name=Raw Iridium
+item.iridium_ingot.name=Iridium Ingot
+item.reinforced_iridium_ingot.name=Reinforced Iridium Ingot
+item.iridium_nugget.iridium_nugget.name=Iridium Nugget
+item.iridium_nugget.impure_klangite_nugget.name=Impure Klangite Nugget
+item.iridium_nugget.vanite_nugget.name=Vanite Nugget
+item.diamond_nugget.diamond_nugget.name=Diamond Shard
+item.diamond_nugget.emerald_nugget.name=Emerald Shard
+item.diamond_nugget.farlander_nugget.name=Farlander Shard
+item.echo_eye.name=Echo Eye
+item.wyrmling_scales.name=Wyrmling Scales
+item.vanite_scythe.name=Vanite Scythe
+item.raw_octoqus.name=Raw Octoqus
+item.cooked_octoqus.name=Cooked Octoqus
+item.beastly_leather.name=Beastly Leather
+item.end_portal_sealent.name=End Portal Sealent
+item.relik_dust.name=Relik Dust
+item.hunger_staff.name=Staff of Sustenance
+item.deepoid_brewing_stand_item.name=Deepoid Brewing Stand
+item.welkin_stick.name=Welkin Stick
+item.iridium_handle.name=Iridium Handle
+item.crimson_star.name=Crimson Star
+item.crimson_dragon_bone.name=Crimson Dragon Bone
+item.crimson_scales.name=Crimson Scales
+item.crimson_eye.name=Crimson Eye
+item.massive_stone_stalagmite.name=Massive Stone Stalagmite
+item.massive_nullstone_stalagmite.name=Massive Nullstone Stalagmite
+item.massive_stone_stalactite.name=Massive Stone Stalactite
+item.massive_nullstone_stalactite.name=Massive Nullstone Stalactite
 
 item.cave_stew.end_stew.name=End Stew
 item.cave_stew.cave_stew.name=Cave Stew
@@ -132,24 +165,83 @@ item.vanite_bucket_water.name=Water Bucket
 item.vanite_bucket_lava.name=Lava Bucket
 item.vanite_bucket_blazlinite.name=Blazlinite Bucket
 item.vanite_bucket_molten_vanite.name=Molten Vanite Bucket
+item.vanite_bucket_mercury.name=Mercury Bucket
+item.bucket_mercury.name=Mercury Bucket
 
-item.potion_regen_extended.name=Extended Potion Of Regeneration
-item.potion_regen_III.name=Potion of Regeneration III
-item.potion_speed_extended.name=Extended Potion Of Speed
-item.potion_speed_III.name=Potion of Speed III
-item.potion_strength_extended.name=Extended Potion Of Strength
-item.potion_strength_III.name=Potion of Strength III
-item.potion_jump_extended.name=Extended Potion Of Leaping
-item.potion_jump_III.name=Potion of Leaping III
-item.potion_water_breathing_extended.name=Extended Potion Of Water Breathing
-item.potion_night_vision_extended.name=Extended Potion Of Night Vision
-item.potion_invisibility_extended.name=Extended Potion Of Invisibility
-item.potion_fire_resistance_extended.name=Extended Potion Of Fire Resistance
+item.potion_speed_extended.potion_speed.name=Extended Potion Of Swiftness
+item.potion_speed_extended.potion_speed_regular.name=Potion Of Swiftness
+item.potion_speed_III.potion_speed.name=Potion Of Swiftness III
+item.potion_speed_III.potion_speed_regular.name=Potion Of Swiftness II
+tooltip.potion.speedII.regular.desc=Speed II (1:30)
+
+item.potion_regen_extended.potion_regen.name=Extended Potion Of Regeneration
+item.potion_regen_extended.potion_regen_regular.name=Potion Of Regeneration
+item.potion_regen_III.potion_regen.name=Potion Of Regeneration III
+item.potion_regen_III.potion_regen_regular.name=Potion Of Regeneration II
+tooltip.potion.regen.regular.desc=Regeneration I (2:00)
+tooltip.potion.regenII.regular.desc=Regeneration II (0:22)
+
+item.potion_strength_extended.potion_strength.name=Extended Potion Of Strength
+item.potion_strength_extended.potion_strength_regular.name=Potion Of Strength
+item.potion_strength_III.potion_strength.name=Potion Of Strength III
+item.potion_strength_III.potion_strength_regular.name=Potion Of Strength II
+tooltip.potion.strength_regular.desc=Strength I (8:00)
+tooltip.potion.strengthII.regular.desc=Strength II (1:30)
+
+item.potion_jump_extended.potion_jump.name=Extended Potion Of Leaping
+item.potion_jump_extended.potion_jump_regular.name=Potion Of Leaping
+item.potion_jump_III.potion_jump.name=Potion of Leaping III
+item.potion_jump_III.potion_jump_regular.name=Potion of Leaping II
+tooltip.potion.jump.regular.desc=Jump Boost I (3:00)
+tooltip.potion.jumpII.regular.desc=Jump Boost II (1:30)
+
+item.awkward_potion.awkward_potion.name=Awkward Potion
+item.awkward_potion.mundane_haste_potion.name=Mundane Potion Of Haste
+item.awkward_potion.thick_haste_potion.name=Thick Potion Of Haste
+item.awkward_potion.mundane_resistance_potion.name=Mundane Potion Of Resistance
+tooltip.no_effect.desc=No Effect
+
+item.awkward_potion.thick_speed_potion.name=Thick Potion Of Swiftness
+item.awkward_potion.thick_regen_potion.name=Thick Potion Of Regeneration
+item.awkward_potion.thick_strength_potion.name=Thick Potion Of Strength 
+item.awkward_potion.thick_jump_potion.name=Thick Potion Of Leaping
+item.awkward_potion.mundane_strength_potion.name=Mundane Potion Of Strength
+item.awkward_potion.mundane_speed_potion.name=Mundane Potion Of Speed
+item.awkward_potion.mundane_water_breathing_potion.name=Mundane Potion Of Water Breathing
+item.awkward_potion.mundane_fire_resistance_potion.name=Mundane Potion Of Fire Resistance
+item.awkward_potion.mundane_night_vision_potion.name=Mundane Potion Of Night Vision
+item.awkward_potion.mundane_regen_potion.name=Mundane Potion Of Regeneration
+item.awkward_potion.mundane_invisibility_potion.name=Mundane Potion Of Invisibility
+item.awkward_potion.mundane_jump_potion.name=Mundane Potion Of Leaping
+
+item.awkward_potion.mundane_blindness_potion.name=Mundane Potion Of Blindness
+item.awkward_potion.blindness_potion.name=Potion Of Blindness
+tooltip.potion.blindness.desc=Blindness (3:00)
+tooltip.potion.warden.desc=Required To Damage The Warden
+item.awkward_potion.relik_potion.name=Potion of Darkness
+
+item.potion_water_breathing_extended.potion_water_breathing.name=Extended Potion Of Water Breathing
+item.potion_water_breathing_extended.potion_water_breathing_regular.name=Potion Of Water Breathing
+tooltip.potion.water.regular.desc=Water Breathing (8:00)
+
+item.potion_night_vision_extended.potion_night_vision.name=Extended Potion Of Night Vision
+item.potion_night_vision_extended.potion_night_vision_regular.name=Potion Of Night Vision
+tooltip.potion.night.regular.desc=Night Vision (8:00)
+
+item.potion_invisibility_extended.potion_invisibility.name=Extended Potion Of Invisibility
+item.potion_invisibility_extended.potion_invisibility_regular.name=Potion Of Invisibility
+tooltip.potion.invisibility.regular.desc=Invisibility (8:00)
+
+item.potion_fire_resistance_extended.potion_fire_resistance.name=Extended Potion Of Fire Resistance
+item.potion_fire_resistance_extended.potion_fire_resistance_regular.name=Potion Of Fire Resistance
+tooltip.potion.fire.regular.desc=Fire Reistance (8:00)
+
 item.potion_resistance.name=Potion Of Resistance
 item.potion_haste.name=Potion Of Haste
 item.potion_haste_II.name=Potion of Haste II
 item.ancient_city_artifact.name=Ancient City Artifact
 item.primeval_horn.name=Primeval Horn
+item.vindicator_insignia.name=Vindicator Insignia
 
 item.novacraft_spawn_egg.name=Spawn
 
@@ -173,6 +265,7 @@ item.vanite_dark_blue_crown.name=Dark Blue Vanite Crown
 item.vanite_notched_crown.name=Notched Vanite Crown
 item.vanite_exotic_crown.name=Exotic Vanite Crown
 item.vanite_mysterious_crown.name=Mysterious Vanite Crown
+item.serpent_crown.name=Serpent Crown
 
 item.warden_sword.name=Warden Sword
 item.warden_pickaxe.name=Warden Pickaxe
@@ -211,6 +304,16 @@ item.crystallized_vanite_leggings.name=Crystallized Vanite Leggings
 item.crystallized_vanite_boots.name=Crystallized Vanite Boots
 item.crystallized_vanite_helmet.name=Crystallized Vanite Helmet
 
+item.iridium_sword.name=Iridium Sword
+item.iridium_pickaxe.name=Iridium Pickaxe
+item.iridium_axe.name=Iridium Axe
+item.iridium_shovel.name=Iridium Shovel
+item.iridium_hoe.name=Iridium Hoe
+
+item.iridium_chestplate.name=Iridium Chestplate
+item.iridium_leggings.name=Iridium Leggings
+item.iridium_boots.name=Iridium Boots
+item.iridium_helmet.name=Iridium Helmet
 
 item.phantom_chestplate.name=Phantom Chestplate
 item.phantom_leggings.name=Phantom Leggings
@@ -334,6 +437,24 @@ tile.nullwart_bricks.name=Nullwart Bricks
 tile.treasure_chest.name=Treaure Crate
 tile.infused_vanite_block.name=Infused Block Of Vanite
 tile.infused_vanite_block_natural.name=Impure Infused Block Of Vanite
+tile.deepoid_bricks.name=Deepoid Bricks
+tile.deepoid_power_core.name=Deepoid Power Core
+tile.deepoid_furnace.name=Deepoid Furnace
+tile.lit_deepoid_furnace.name=Deepoid Furnace
+tile.deepoid_brewing_stand.name=Deepoid Brewing Stand
+tile.glow_vines.name=Glow Vine
+tile.bloomed_glow_vines.name=Bloomed Glow Vine
+tile.cinnabar_stalagmite.name=Cinnabar Stalagmite
+tile.cinnabar_stalactite.name=Cinnabar Stalactite
+tile.large_cinnabar_stalagmite.name=Large Cinnabar Stalagmite
+tile.large_cinnabar_stalactite.name=Large Cinnabar Stalactite
+tile.cinnabar_brimstone.name=Cinnabar Brimstone Ore
+
+tile.cave_bloom.name=White Cave Bloom
+tile.blue_cave_bloom.name=Blue Cave Bloom
+tile.magenta_cave_bloom.name=Magenta Cave Bloom
+
+tile.infused_iridium_bricks_copartz_infused_iridium_bricks.name=Copartz Infused Iridium Bricks
 
 tile.sculk_sensor.name=Sculk Grass
 tile.grimstone_shrieker.name=Warden Altar
@@ -357,7 +478,6 @@ tile.torchflower.name=Torchflower
 tile.frontierslate_klangite_ore.name=Klangite Ore
 tile.luminant_log.name=Luminant Log
 tile.luminant_planks.name=Luminant Planks
-tile.luminant_sapling.name=Luminant Sapling
 tile.luminant_leaves.name=Luminant Leaves
 tile.luminant_sapling.name=Luminant Sapling
 tile.stone_vanite_ore.name=Vanite Ore
@@ -378,9 +498,9 @@ tile.molten_vanite.name=Molten Vanite
 tile.crystallized_vanite.name=Crystallized Vanite
 tile.cracked_vanite_crystal_cauldron.name=Cracked Vanite Cauldron
 tile.deepfire.name=Deepfire
-tile.blazlinite_blend.name=Blazlinite Blend
+tile.blazlinite_blend.name=Block Of Blazlinite
 tile.deep_one_egg.name=Deep One Dragon Egg
-tile.deep_one_egg_activated.name=Activated Deep One Egg
+tile.deep_one_egg_activated.name=Crimson Dragon Egg
 tile.vanite_bricks.name=Vanite Bricks
 tile.carved_vanite_bricks.name=Carved Vanite Bricks
 tile.glowing_carved_vanite_bricks.name=Vanite Lamp
@@ -401,7 +521,7 @@ tile.sculk_brick_bookshelf.name=Sculk Brick Bookshelf
 tile.advanced_enchantment_table.name=Advanced Enchantment Table
 tile.destitude_growth.name=Destitute Growth
 tile.destitude_block.name=Destitute Block
-tile.destitude_bloom.name=Destitude Bloom
+tile.destitude_bloom.name=Destitute Bloom
 tile.destitude_vein.name=Destitute Vein
 tile.living_ender.name=Living Ender
 tile.dark_lotus.name=Dark Lotus
@@ -420,8 +540,51 @@ tile.activated_reinforced_nullstone.name=Activated Reinforced Nullstone
 tile.unknown_portal.name=Portal To The Unknown
 tile.unknown_portal_activator.name=Unknown Portal Activator
 tile.unknown_portal_sealed.name=Sealed Portal To The Unknown
+tile.blazing_coal_block.name=Block Of Blazing Coal
+tile.trap_tophinite.name=Block Of Tophinite
+tile.rich_etherstone.name=Rich Etherstone
+tile.rich_etherstone_spike.name=Etherstone Spike
+tile.ancient_warper.name=Ancient Teleporter
+tile.luminant_fence.name=Luminant Fence
+tile.vanite_anvil.name=Vanite Anvil
+tile.iridium_bricks.name=Iridium Bricks
+tile.cracked_end_portal_frame.name=Cracked End Portal Frame
+tile.welkin_log.name=Welkin Log
+tile.welkin_planks.name=Welkin Planks
+tile.massive_stone_stalactite_bottom.name=Massive Stone Stalactite
+tile.massive_stone_stalactite_top.name=Massive Stone Stalactite
+tile.massive_stone_stalagmite_bottom.name=Massive Stone Stalagmite
+tile.massive_stone_stalagmite_top.name=Massive Stone Stalagmite
+tile.massive_nullstone_stalactite_top.name=Massive Nullstone Stalactite
+tile.massive_nullstone_stalactite_bottom.name=Massive Nullstone Stalactite
+tile.massive_nullstone_stalagmite_bottom.name=Massive Nullstone Stalagmite
+tile.massive_nullstone_stalagmite_top.name=Massive Nullstone Stalagmite
+tile.grimstone_stalagmite.name=Grimstone Stalagmite
+tile.grimstone_stalactite.name=Grimstone Stalactite
+tile.large_grimstone_stalagmite.name=Large Grimstone Stalagmite
+tile.large_grimstone_stalactite.name=Large Grimstone Stalactite
+tile.cinnabar.name=Cinnabar
+tile.cinnabar_bricks.name=Cinnabar Bricks
+tile.stibnite.name=Stibnite
+tile.stibnite_bricks.name=Stibnite Bricks
+tile.cinnabar_brimstone_ore.name=Cinnabar Brimstone Ore
+tile.cinnabar_pherithium_stalagmite.name=Cinnabar Pherithium Stalagmite
+tile.cinnabar_pherithium_stalactite.name=Cinnabar Pherithium Stalactite
+tile.mercury.name=Mercury
+tile.lava_sponge_lava_sponge.name=Lava Sponge
+tile.lava_sponge_lava_sponge_wet.name=Hot Lava Sponge
 
+tile.iron_pile.name=Iron Pile
+tile.gold_pile.name=Gold Pile
+tile.lapis_pile.name=Lapis Lazuli Pile
+tile.emerald_pile.name=Emerald Pile
+tile.diamond_pile.name=Diamond Pile
+tile.crystal_pile.name=Crystal Pile
+tile.iridium_pile.name=Iridium Pile
+tile.vanite_pile.name=Vanite Pile
 
+tile.potion_vanite_cauldron.name=Vanite Cauldron
+tile.lava_vanite_cauldron.name=Vanite Cauldron
 tile.vanite_cauldron.name=Vanite Cauldron
 tile.molten_vanite_cauldron.name=Molten Vanite Cauldron
 tile.molten_vanite_crystal_cauldron.name=Molten Vanite Crystal Cauldron
@@ -446,6 +609,19 @@ tile.large_nullstone_stalactite.name=Large Nullstone Stalactite
 tile.icicle.name=Icicle
 tile.glow_torch.name=Glow Torch
 tile.vanite_torch.name=Vanite Torch
+tile.mercury_vanite_cauldron.name=Vanite Cauldron
+
+tile.iridium_furnace.name=Iridium Furnace
+tile.iridium_power_core.name=Iridium Power Core
+tile.iridium_trapdoor.name=Iridium Trapdoor
+tile.infused_iridium_bricks_copartz_infused_iridium_bricks.name=Copartz Infused Iridium Bricks
+tile.infused_iridium_bricks_larimar_infused_iridium_bricks.name=Larimar Infused Iridium Bricks
+tile.infused_iridium_bricks_tsavorokite_infused_iridium_bricks.name=Tsavorokite Infused Iridium Bricks
+tile.infused_iridium_bricks_yttrlinsite_infused_iridium_bricks.name=Yttrlinsite Infused Iridium Bricks
+tile.infused_iridium_bricks_aether_infused_iridium_bricks.name=Aether Infused Iridium Bricks
+tile.infused_iridium_bricks_null_infused_iridium_bricks.name=Null Infused Iridium Bricks
+tile.infused_iridium_bricks_echo_infused_iridium_bricks.name=Echo Infused Iridium Bricks
+tile.cracked_iridium_bricks.name=Cracked Iridium Bricks
 
 tile.grimstone_diamond.name=Grimstone Diamond Ore
 tile.grimstone_emerald.name=Grimstone Emerald Ore
@@ -486,7 +662,7 @@ tile.arctic_moss_carpet.name=Arctic Moss Carpet
 tile.glow_lichen.name=Glow Lichen
 tile.grim_lichen.name=Grim Lichen
 tile.dark_lichen.name=Dark Lichen
-tile.bright_lichen.name=Bright Lichen
+tile.bright_lichen.name=Cinnabar Lichen
 
 tile.sculk_block.name=Sculk
 tile.inked_sculk_block.name=Inked Sculk
@@ -580,10 +756,8 @@ tile.nova_craft.null_bud.name=Null Cluster
 tile.nova_craft.null_medium_bud.name=Null Cluster
 tile.nova_craft.null_large_bud.name=Null Cluster
 tile.nova_craft.null_cluster.name=Null Cluster
-
 tile.variegated_block.name=Block of Variegated Shards
 tile.vanite_cluster.name=Vanite Cluster
-
 tile.nullified_vanite.name=Nullified Vanite
 tile.crystallized_sculk.name=Crystallized Sculk
 tile.legendary_beacon.name=Legendary Beacon
@@ -592,6 +766,18 @@ tile.unbreakable_ancient_chest.name=Locked Ancient City Chest
 tile.activated_unknown_portal_activator.name=Activated Unknown Portal Activator
 tile.nullstone_deactivator.name=Nullstone Deactivator
 tile.cracked_nullstone_deactivator.name=Cracked Nullstone Deactivator
+tile.basal.name=Basal
+tile.basal_bricks.name=Basal Bricks
+tile.cracked_basal_bricks.name=Cracked Basal Bricks
+tile.glowing_basal.name=Glowing Basal
+tile.chiseled_basal.name=Chiseled Basal
+tile.basal_scrap.name=Basal Scrap
+tile.glowing_obsidian.name=Glowing Obsidian
+tile.meteorite_block.name=Block of Meteorite
+tile.iridium_ore.name=Iridium Ore
+tile.block_of_iridium.name=Block of Iridium
+tile.vanite_pumpkin.name=Vanite Pumpkin
+tile.cracked_iridium_furnace.name=Cracked Iridium Furnace
 
 #Stairs Names
 tile.grimstone_stairs.name=Grimstone Stairs
@@ -619,6 +805,11 @@ tile.lacuna_stairs.name=Lacuna Plank Stairs
 tile.luminant_stairs.name=Luminant Plank Stairs
 tile.vanite_brick_stairs.name=Vanite Brick Stairs
 tile.carved_vanite_brick_stairs.name=Carved Vanite Brick Stairs
+tile.basal_stairs.name=Basal Stairs
+tile.basal_brick_stairs.name=Basal Brick Stairs
+tile.cinnabar_stairs.name=Cinnabar Stairs
+tile.stibnite_brick_stairs.name=Stibnite Brick Stairs
+tile.cinnabar_brick_stairs.name=Cinnabar Brick Stairs
 
 #Wall Names
 tile.grimstone_wall.name=Grimstone Wall
@@ -644,6 +835,11 @@ tile.calcite_brick_wall.name=Calcite Brick Wall
 tile.calcite_tiled_wall.name=Calcite Tiled Wall
 tile.vanite_brick_wall.name=Vanite Brick Wall
 tile.carved_vanite_brick_wall.name=Carved Vanite Brick Wall
+tile.basal_wall.name=Basal Wall
+tile.basal_brick_wall.name=Basal Brick Wall
+tile.cinnabar_wall.name=Cinnabar Wall
+tile.stibnite_brick_wall.name=Stibnite Brick Wall
+tile.cinnabar_brick_wall.name=Cinnabar Brick Wall
 
 #Slab Names
 grimstone_slab.name=Grimstone Slab
@@ -671,6 +867,11 @@ lacuna_slab.name=Lacuna Plank Slab
 luminant_slab.name=Luminant Plank Slab
 vanite_brick_slab.name=Vanite Brick Slab
 carved_vanite_brick_slab.name=Carved Vanite Brick Slab
+basal_slab.name=Basal Slab
+basal_brick_slab.name=Basal Brick Slab
+cinnabar_slab.name=Cinnabar Slab
+cinnabar_brick_slab.name=Cinnabar Brick Slab
+stibnite_brick_slab.name=Stibnite Brick Slab
 
 
 #Double Slab Names
@@ -699,6 +900,11 @@ tile.lacuna_double_slab.name=Lacuna Plank Double Slab
 tile.luminant_double_slab.name=Luminant Plank Double Slab
 tile.vanite_brick_double_slab.name=Vanite Brick Double Slab
 tile.carved_vanite_brick_double_slab.name=Carved Vanite Brick Double Slab
+tile.basal_double_slab.name=Basal Double Slab
+tile.basal_brick_double_slab.name=Basal Brick Double Slab
+tile.cinnabar_double_slab.name=Cinnabar Double Slab
+tile.cinnabar_brick_double_slab.name=Cinnabar Brick Double Slab
+tile.stibnite_brick_double_slab.name=Stibnite Brick Double Slab
 
 #Tabs
 tab.novacraft_tools=Novacraft Tools
@@ -717,6 +923,9 @@ gui.reinforced_nullstone=This block radiates a chilling aura. A slot similar to 
 gui.unknown_portal_activator=This device while flaming radiates a chilling aura. Perhaps adding the correct fuel to each of the reinforced nullstone blocks will ignite the "portal"?
 gui.unknown_portal_activator_ignited=The surrounding reinforced nullstone blocks have been ignited with the correct fuel yet nothing is happening... Perhaps something is missing from the control device? There is an indentation within the center of a star that perhaps activates the portal?
 gui.unknown_portal_activated=The air turns cold and day instantly turns to night and time "stops". Reality itself begins to fracture around the portal to the unknown. You feel as if someone or something is watching you. Perhaps The Warden was not just guarding you from opening the portal but also keeping the "Prisoner" from escaping...
+gui.deepoid_furnace.invalid_structure=Deepoid Bricks must be placed around the deepoid furnace and a deepoid power core behind furnace.
+gui.container.repair=Repair & Surpass
+gui.iridium_furnace.invalid_structure=Iridium Bricks must be placed around the iridium furnace and a iridium power core behind furnace.
 
 #Tool Tips
 tooltip.horn.ponder.desc=Ponder
@@ -750,6 +959,8 @@ tooltip.warden_sword.desc=Heals player when hitting an entity
 tooltip.warden_armor.desc=Slightly Increases Health Per Piece
 tooltip.warden_tools.desc=Decent Efficiency and Durability
 
+tooltip.iridium_armor.desc=Slightly Increases Health Per Piece
+
 tooltip.kylazite_sword.desc=Fires projectiles, consumes xancium pellets
 tooltip.kylazite_pickaxe.desc=Built in Fortune that stacks with the enchantment
 tooltip.kylazite_armor.desc=Full set grants aura that damages hostiles
@@ -771,6 +982,7 @@ tooltip.ice_sceptor.desc=Consumes Snowballs
 tooltip.end_staff.desc=Teleports players without fall damage
 tooltip.crystal_staff.desc=Use on a crystal bud
 tooltip.vanite_trident.desc=Unbreakable
+tooltip.vanite_scythe.desc=Slows and Withers Entities
 tooltip.diamond_firecharge.desc=Consumes Firecharges
 tooltip.vanite_firecharge.desc=Consumes Firecharges
 tooltip.klangite_firecharge.desc=Consumes Xancium Firecharges
@@ -784,8 +996,13 @@ tooltip.exotic_vanite_crown.desc=Slightly Increases Attack Damage
 tooltip.dark_blue_vanite_crown.desc=Moderately Decreases Knockback
 tooltip.mysterious_vanite_crown.desc=Slightly Increases Max HP
 
+tooltip.serpent_crown1.desc=Moderately Increases Movement Speed
+tooltip.serpent_crown2.desc=Puts Out Fire
+
 tooltip.explosive_ingot.desc=Throw this into the void!
 tooltip.anicent_city_totem.desc=Use Half HP to banish all lesser sculk mobs nearby!
+
+tooltip.hunger_staff.desc=Restores most Hunger Bars
 
 tooltip.diamond_bow.desc=+2 damage
 tooltip.netherite_bow.desc=+4 damage
@@ -802,20 +1019,27 @@ tooltip.large_ancient_city_chest.desc=Large Ancient City Chest
 tooltip.right_click_bed.desc=Respawn Point Set
 tooltip.bed_destroyed.desc=Respawn Point Set to SpawnPoint!
 
+tooltip.deepoid_furnace.desc=Deepoid Furnace
+tooltip.iridium_furnace.desc=Iridium Furnace
+tooltip.deepoid_brewing_stand.desc=Deepoid Brewing Stand
+
 tooltip.dimensional_sealent.desc=Use on Cracked Nullstone Deactivators while holding shift
 tooltip.dimensional_sealent2.desc=and the Unknown Portal Activator last
 tooltip.sealed_unknown_portal.desc=The portal is sealed but the evil that was briefly released still persists in the world...
 tooltip.activated_unknown_portal_activator.desc=The rift between the two realms is breaking, perhaps the Ancient Builders behind somekind of failsafe to seal the portal once again?
 
 tooltip.nullstone_deactivators_cracked.desc=The rift between the two realms is breaking, activating it now will do nothing. I first need to stabilize the portal using the dimensional sealant on the cracked nullstone deactivators left behind by the Ancient Builders.
-
 tooltip.nullstone_deactivator.desc=The device has engravings on it as if perfectly cut all along it. Perhaps using somekind of sealant on it will fix it?
-
 tooltip.impure_ousider_ingot.desc=Shift Right Click on the Sealed Portal to the Unknown!
+
+tooltip.vindicator_insignia.desc=Used to locate Mansions
+tooltip.echo_eye.desc=Used to locate Ancient Cities
+tooltip.crimson_eye.desc=Used to locate Floating Islands
 
 #Potion Tool Tips
 tooltip.potion.resistance.desc=Resistance I (32:00)
 tooltip.potion.speed.desc=Speed I (24:00)
+tooltip.potion.speed_regular.desc=Speed I (8:00)
 tooltip.potion.speedIII.desc=Speed III (6:00)
 tooltip.potion.strength.desc=Strength I (24:00)
 tooltip.potion.strengthIII.desc=Strength III (4:00)
@@ -829,6 +1053,51 @@ tooltip.potion.invisibility.desc=Invisibility (24:00)
 tooltip.potion.fire.resistance.desc=Fire Resistance (24:00)
 tooltip.potion.haste.desc=Haste I (32:00)
 tooltip.potion.hasteII.desc=Haste II (8:00)
+
+tooltip.potion.mundane_strength.recipe.desc=Recipe: Strength I + Anomalous Essence
+tooltip.potion.mundane_speed.recipe.desc=Recipe: Speed I + Brimstone Dust
+tooltip.potion.mundane_water.recipe.desc=Recipe: Water Breathing + Sea Serpent Scales
+tooltip.potion.mundane_fire.recipe.desc=Recipe: Fire Resistance + Blazing Serpent Fang
+tooltip.potion.mundane_night.recipe.desc=Recipe: Night Vision + Sculked Monitor Eye
+tooltip.potion.mundane_regen.recipe.desc=Recipe: Regeneration + Wyrmling Scales
+tooltip.potion.mundane_jump.recipe.desc=Recipe: Leaping I + Glow Ink Sac
+tooltip.potion.mundane_blindness.recipe.desc=Recipe: Awkward + Static Essence
+tooltip.potion.mundane_blindness_other.recipe.desc=Recipe: Awkward + Relik Dust
+tooltip.potion.mundane_haste.recipe.desc=Recipe: Awkward + Pherithium Carrot
+tooltip.potion.thick_haste.recipe.desc=Recipe: Awkward + Cave Monitor Scales
+tooltip.potion.mundane_resist.recipe.desc=Recipe: Awkward + Nullifed Slimeball
+tooltip.potion.mundane_invis.recipe.desc=Recipe: Invisibility + Wardling Dust
+tooltip.potion.thick_speed.recipe.desc=Recipe: Speed II + Ender Avis Feather 
+tooltip.potion.thick_regen.recipe.desc=Recipe: Regeneration II + Sculk Dweller Heart
+tooltip.potion.thick_strength.recipe.desc=Recipe: Strength II + Deepoid Horn
+tooltip.potion.thick_jump.recipe.desc=Recipe: Leaping II + Phoenix Feather
+tooltip.potion.haste.recipe.desc=Recipe: Mundane Haste + Nullwart Blend
+tooltip.potion.hasteII.recipe.desc=Recipe: Thick Haste + Nullwart Blend
+tooltip.potion.resistI.recipe.desc=Recipe: Mundane Resistance + Nullwart Blend
+
+tooltip.potion.jump_extend.recipe.desc=Recipe: Mundane Leaping I + Nullwart Blend
+tooltip.potion.jumpIII.recipe.desc=Recipe: Thick Leaping II + Nullwart Blend
+tooltip.potion.invis_extend.recipe.desc=Recipe: Mundane Invisibility + Nullwart Blend
+tooltip.potion.strength_extend.recipe.desc=Recipe: Mundane Strength + Nullwart Blend
+tooltip.potion.speed_extend.recipe.desc=Recipe: Mundane Speed + Nullwart Blend
+tooltip.potion.water_extend.recipe.desc=Recipe: Mundane Water Breathing + Nullwart Blend
+tooltip.potion.fire_extend.recipe.desc=Recipe: Mundane Fire Resistance + Nullwart Blend
+tooltip.potion.night_extend.recipe.desc=Recipe: Mundane Night Vision + Nullwart Blend
+tooltip.potion.regen_extend.recipe.desc=Recipe: Mundane Regeneration + Nullwart Blend
+tooltip.potion.strengthIII.recipe.desc=Recipe: Thick Strength + Nullwart Blend
+tooltip.potion.speedIII.recipe.desc=Recipe: Thick Speed + Nullwart Blend
+tooltip.potion.regenIII.recipe.desc=Recipe: Thick Regeneration + Nullwart Blend
+tooltip.potion.blindness.recipe.desc=Recipe: Mundane Blindness + Nullwart Blend
+
+tooltip.potion.deepfire_blend.desc=Vanite Cauldron Recipe: Healing II +
+tooltip.potion.deepfire_blend2.desc=Yttrlinisite Shard + Deepoid Horn
+
+tooltip.potion.end_portal_sealent.desc=Vanite Cauldron Recipe: Healing II +
+tooltip.potion.end_portal_sealent2.desc=Relik Dust + Ender Pearl + Farlander Shard
+
+tooltip.potion.static_blend.desc=Vanite Cauldron Recipe: Deepfire Blend +
+tooltip.potion.static_blend2.desc=Crystallized End Shard + Wardling Dust +
+tooltip.potion.static_blend3.desc=Warden Dust + Static Essence
 
 tooltip.cave_stew2.desc=Night Vision (4:00)
 tooltip.cave_stew.desc=Haste I (4:00)
@@ -1008,6 +1277,8 @@ achievement.ancient_loot.desc=Unlock an Ancient Chest
 achievement.mach_2.desc=Equip Ancient Leggings
 achievement.miners_meal.desc=Consume Miner's Stew
 
+death.attack.mercury=%1$s was poisoned by mercury
+
 #Entities
 entity.nova_craft.XTNT.name=Xancium TNT
 entity.nova_craft.glow_squid.name=Glow Squid
@@ -1044,7 +1315,7 @@ entity.nova_craft.sea_serpent.name=Sea Serpent
 entity.nova_craft.deepoid_dragon.name=The Deep One
 entity.nova_craft.crystal_golem.name=Crystal Golem
 entity.nova_craft.bloviator.name=Bloviator
-entity.nova_craft.death_stalker.name=Death Stalker
+entity.nova_craft.death_stalker.name=Desert Scorpion
 entity.nova_craft.vargouzite.name=Vargouzite
 entity.nova_craft.reality_distorter.name=Reality Distorter
 entity.nova_craft.destitumite.name=Destitumite
@@ -1065,6 +1336,21 @@ entity.nova_craft.hardmode_slime.name=Slime
 entity.nova_craft.hardmode_magmacube.name=Magma Cube
 entity.nova_craft.hardmode_ghast.name=Ghast
 entity.nova_craft.outsider.name=Outsider
+entity.nova_craft.savage_serpent.name=Savage Serpent
+entity.nova_craft.serpent_queen.name=The Blazing Serpent Queen
+entity.nova_craft.creepy_cube.name=Creepy Cube
+entity.nova_craft.creaking.name=Creaking
+entity.nova_craft.nova_frog.name=Frog
+entity.nova_craft.crystal_slime.name=Rich Slime
+entity.nova_craft.soloid.name=Soloid
+entity.nova_craft.echo_eye.name=Echo Eye
+entity.nova_craft.giant_frog.name=Giant Frog
+entity.nova_craft.wyrmling.name=Wyrmling
+entity.nova_craft.nova_ravager.name=Ravager
+entity.nova_craft.corruptist.name=Cryologer
+entity.nova_craft.octoqus.name=Octoqus
+entity.nova_craft.relik.name=Relik
+entity.nova_craft.crimson_dragon.name=Crimson Dragon
 
 #Spawn Eggs
 entity.XTNT.name=Xancium TNT
@@ -1102,7 +1388,7 @@ entity.sea_serpent.name=Sea Serpent
 entity.deepoid_dragon.name=The Deep One
 entity.crystal_golem.name=Crystal Golem
 entity.bloviator.name=Bloviator
-entity.death_stalker.name=Death Stalker
+entity.death_stalker.name=Desert Scorpion
 entity.vargouzite.name=Vargouzite
 entity.reality_distorter.name=Reality Distorter
 entity.destitumite.name=Destitumite
@@ -1123,3 +1409,17 @@ entity.hardmode_slime.name=Hardmode Slime
 entity.hardmode_magmacube.name=Hardmode Magma Cube
 entity.hardmode_ghast.name=Hardmode Ghast
 entity.outsider.name=Outsider
+entity.savage_serpent.name=Savage Serpent
+entity.serpent_queen.name=The Blazing Serpent Queen
+entity.creepy_cube.name=Creepy Cube
+entity.creaking.name=Creaking
+entity.nova_frog.name=Frog
+entity.crystal_slime.name=Rich Slime
+entity.soloid.name=Soloid
+entity.giant_frog.name=Giant Frog
+entity.wyrmling.name=Wyrmling
+entity.nova_ravager.name=Ravager
+entity.corruptist.name=Cryologer
+entity.octoqus.name=Octoqus
+entity.relik.name=Relik
+entity.crimson_dragon.name=Crimson Dragon

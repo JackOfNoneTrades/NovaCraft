@@ -1,7 +1,7 @@
-package com.nova_craftBlocks;
+package com.NovaCraftBlocks;
 
-import com.nova_craft.NovaCraft;
-import com.nova_craft.sounds.ModSounds;
+import com.NovaCraft.NovaCraft;
+import com.NovaCraft.sounds.ModSounds;
 import com.ibm.icu.impl.duration.impl.Utils;
 
 import cpw.mods.fml.relauncher.Side;
@@ -19,7 +19,7 @@ public class BlockChiseledGrimstone extends Block {
 
 	@SideOnly(Side.CLIENT)
 	private IIcon iconFace, iconTop;
-
+	
 	public BlockChiseledGrimstone() {
 		super(Material.rock);
 		this.setHardness(3);
@@ -27,7 +27,7 @@ public class BlockChiseledGrimstone extends Block {
 		this.setStepSound(ModSounds.soundGrimstoneBricks);
 		this.setHarvestLevel("pickaxe", 1);
 	}
-
+	
 	@Override
 	@SideOnly(Side.CLIENT)
 	public IIcon getIcon(int side, int meta){
@@ -38,8 +38,8 @@ public class BlockChiseledGrimstone extends Block {
 	@SideOnly(Side.CLIENT)
 	public void registerBlockIcons(IIconRegister iconRegister){
 		blockIcon = iconRegister.registerIcon("nova_craft:chiseled_grimstone");
-		iconFace = iconRegister.registerIcon("nova_craft:chiseled_grimstone");
-		iconTop = iconRegister.registerIcon("nova_craft:chiseled_grimstone");
+		iconFace = iconRegister.registerIcon("nova_craft:grimstonenew_top");
+		iconTop = iconRegister.registerIcon("nova_craft:grimstonenew_top");
 	}
 
 }
